@@ -1,0 +1,19 @@
+{
+  "name": "ReelSetu",
+  "short_name": "ReelSetu",
+  "description": "Create, share and grow your short videos.",
+  "start_url": "/reelsetu",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f8ff",
+  "theme_color": "#f7f9ff",
+  "icons": [
+    {
+      "src": "/reelsetu-asset/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
